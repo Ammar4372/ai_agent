@@ -1,6 +1,6 @@
 import os
 
-from config import max_chars
+from functions.config import max_chars
 
 
 def get_file_content(working_directory, file_path):
